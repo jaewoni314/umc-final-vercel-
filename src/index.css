@@ -1,0 +1,29 @@
+@import url('https://api.fontshare.com/v2/css?f[]=satoshi@400,500,600,700&display=swap');
+
+:root {
+  --bg:        #0d0d0f;
+  --surface:   #16161a;
+  --surface-2: #1e1e24;
+  --border:    rgba(255,255,255,0.08);
+  --text:      #e8e8ed;
+  --text-muted:#8a8a9a;
+  --accent:    #e8b84b;
+  --accent-dim:rgba(232,184,75,0.15);
+  --red:       #e85555;
+  --yellow:    #e8c84b;
+  --green:     #4be87a;
+  --radius:    10px;
+  --transition:180ms cubic-bezier(0.16,1,0.3,1);
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { -webkit-font-smoothing: antialiased; scroll-behavior: smooth; }
+body {
+  font-family: 'Satoshi', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100dvh;
+  line-height: 1.6;
+}
+button, input, select { font-family: inherit; }
+img { display: block; max-width: 100%; }
